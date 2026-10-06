@@ -29,6 +29,7 @@ require("lazy").setup({
 		require('plugins.which-key'), -- keybinds popup
 		require('plugins.nvim-lint'), -- very simple async linter
 		require('plugins.nvim-autopairs'), -- autopairs
+		require('plugins.copilot') -- github copilot (unofficial, but much better) plugin
 	},
   -- Configure any other settings here. See the documentation for more details.
   -- colorscheme that will be used when installing plugins.
