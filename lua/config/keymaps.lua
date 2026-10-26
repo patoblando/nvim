@@ -37,3 +37,7 @@ vim.keymap.set({ 'n' }, '<leader>e', '<cmd>NvimTreeToggle<Enter>') -- Tree explo
 vim.keymap.set({ 'n' }, '<leader>qq', '<cmd>qa<Enter>') -- Quit neovim
 vim.keymap.set({ 'v' }, '<leader>c', '"+y<Enter>') -- Yank into clipboard
 
+-- Diagnostics
+vim.keymap.set({ 'n' }, '<leader>d', function()
+  vim.diagnostic.open_float(nil, {focus = false, border = "rounded"})
+end)

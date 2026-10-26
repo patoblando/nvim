@@ -12,4 +12,6 @@ wk.add({
 -- Misc --
 	{ "<leader>w", desc = "Write file" },
 	{ "<leader>e", desc = "Toggle file explorer" },
+-- diagnostics --
+	{ "<leader>d", desc = "Show diagnostic" }
 })
