@@ -30,7 +30,8 @@ require("lazy").setup({
 		require('plugins.nvim-lint'), -- very simple async linter
 		require('plugins.nvim-autopairs'), -- autopairs
 		require('plugins.copilot'), -- github copilot (unofficial, but much better) plugin
-		require('plugins.vimtex') -- filetype and syntax plugin for LaTeX files
+		require('plugins.vimtex'), -- filetype and syntax plugin for LaTeX files
+		require('plugins.latexsuite'), -- latex suite obsidian plugin snippets
 	},
   -- Configure any other settings here. See the documentation for more details.
   -- colorscheme that will be used when installing plugins.
